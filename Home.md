@@ -19,7 +19,7 @@ yarn genesis
 After running the `yarn genesis` command above, a `builds/` directory would be created within the `blockchain-starter`'s root directory with the following artefacts generated:
 
 - `accounts/` containing accounts with the following details:
-    - address: made up of 42 hexadecimal characters
+    - address: made up of 40 hexadecimal characters prefixed by `0x`
     - password: the password is `password`
 - `db/` containing chain data, key store, etc
 - the `genesis.json` file specifying the genesis block
