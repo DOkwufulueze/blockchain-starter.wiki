@@ -24,7 +24,7 @@ After running the `yarn genesis` command above, a `builds/` directory would be c
 
 ## 2. Start the network
 
-To start the network which has been initialised in [step 1](#set-up-the-blockchain), just run the [start-network](https://github.com/DOkwufulueze/blockchain-starter/blob/master/lib/start-network) script. You could do this using yarn too:
+To start the network which has been initialised in [step 1](#1set-up-the-blockchain), just run the [start-network](https://github.com/DOkwufulueze/blockchain-starter/blob/master/lib/start-network) script. You could do this using yarn too:
 
 ```shell
 yarn start
