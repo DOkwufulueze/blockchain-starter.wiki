@@ -1,9 +1,8 @@
 # Blockchain Starter
 
-![shubham-dhage-IlUq1ruyv0Q-unsplash](https://user-images.githubusercontent.com/13135088/158921195-6c778316-6679-4e7e-a393-7180ef5ffec0.jpg)
+![shubham-dhage-IlUq1ruyv0Q-unsplash](https://user-images.githubusercontent.com/13135088/158922444-3ed486d9-b4a8-48f6-b346-5994c8b70284.jpg)
 
 Photo by <a href="https://unsplash.com/@theshubhamdhage?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Shubham Dhage</a> on <a href="https://unsplash.com/s/photos/ethereum?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
-
 
 ## About
 
