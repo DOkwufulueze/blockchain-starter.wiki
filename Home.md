@@ -1,8 +1,15 @@
 # Blockchain Starter
 
+![shubham-dhage-IlUq1ruyv0Q-unsplash](https://user-images.githubusercontent.com/13135088/158921195-6c778316-6679-4e7e-a393-7180ef5ffec0.jpg)
+
+Photo by <a href="https://unsplash.com/@theshubhamdhage?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Shubham Dhage</a> on <a href="https://unsplash.com/s/photos/ethereum?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
+
+
+## About
+
 The `blockchain-starter` allows you to quickly create a private blockchain with 10 addresses and run a local network.
 
-## How To
+## How-To
 
 There are two steps to getting everything up and running:
 
